@@ -17,7 +17,7 @@
 
 
 <p align="center">
-  <strong>Portfolio:</strong> <a href="https://isha-arjun-portfolio.vercel.app/">isha-arjun-portfolio.vercel.app</a> · Neon Aether dev · MacCompat dev · Open to collabs
+  <strong>Portfolio:</strong> <a href="https://isha-arjun-portfolio.vercel.app">isha-arjun-portfolio.vercel.app</a> · <a href="https://neonaether.netlify.app">Neon Aether</a> · <a href="https://maccompat.vercel.app">MacCompat</a> · Open to collabs
 </p>
 
 ---
